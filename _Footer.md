@@ -1,1 +1,1 @@
-test
+> 마인크래프트 디나서버 | https://d-na.kr/ | 주소 : d-na.kr | 버전 : 1.19.2 | 디스코드 : https://discord.com/invite/Rqr6XYMsZE
