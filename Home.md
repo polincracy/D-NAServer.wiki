@@ -1,1 +1,1 @@
-Welcome to the D-NAServer wiki!
+마인크래프트 디나서버 위키에 오신것을 환영합니다!
